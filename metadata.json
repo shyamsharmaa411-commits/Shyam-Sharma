@@ -1,0 +1,8 @@
+{
+  "name": "GadgetKart",
+  "description": "Premium Indian electronics and gadgets e-commerce platform with Mobile OTP auth, Razorpay/Cashfree/UPI payments, and full admin CMS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metalDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#27272A"/>
+      <stop offset="50%" stop-color="#18181B"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <linearGradient id="metalSilver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E4E4E7"/>
+      <stop offset="50%" stop-color="#A1A1AA"/>
+      <stop offset="100%" stop-color="#71717A"/>
+    </linearGradient>
+    <linearGradient id="glassScreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#27272A"/>
+      <stop offset="45%" stop-color="#18181B"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <linearGradient id="glassSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="#F4F4F5"/>
+  
+    <ellipse cx="400" cy="460" rx="205" ry="22" fill="url(#floorShadow)"/>
+    <path d="M235 235 C205 235 170 320 182 395 C190 432 230 435 258 400 L300 350 L500 350 L542 400 C570 435 610 432 618 395 C630 320 595 235 565 235 Z" fill="url(#metalDark)"/>
+    <circle cx="280" cy="295" r="28" fill="#27272A" stroke="#52525B" stroke-width="2"/>
+    <circle cx="465" cy="335" r="24" fill="#27272A" stroke="#52525B" stroke-width="2"/>
+    <circle cx="335" cy="335" r="24" fill="#27272A" stroke="#52525B" stroke-width="2"/>
+    <circle cx="525" cy="285" r="8" fill="#FF5A1F"/>
+    <circle cx="548" cy="302" r="8" fill="#52525B"/>
+    <circle cx="502" cy="302" r="8" fill="#52525B"/>
+    <circle cx="525" cy="319" r="8" fill="#52525B"/>
+</svg>
